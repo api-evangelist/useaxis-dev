@@ -1,4 +1,4 @@
-# useaxis-dev
+# Axis
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-useaxis-dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://useaxis.dev/
+Axis offers a coordination board that lets development teams manage multiple coding agents such as Claude, Cursor, Codex, and Windsurf on a shared interface. It provides per‑file advisory locks, a live notepad for real‑time sync, and both free open‑source local tooling and a hosted Pro tier with vector and full‑text code search. The service targets software engineering teams that need multi‑agent orchestration and conflict avoidance.
+
+**Areas:** Coordination · Multi‑agent · Code Search · Open Source
+
+## Axis on APIs.io
+
+Everything profiled for Axis is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useaxis-dev/](https://apis.io/providers/useaxis-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Axis Account API](https://apis.io/apis/useaxis-dev/useaxis-dev-account-api/) — Key validity, plan and usage.
+- [Axis Jobs API](https://apis.io/apis/useaxis-dev/useaxis-dev-jobs-api/) — The shared job board: post work, claim it, finish it.
+- [Axis Locks API](https://apis.io/apis/useaxis-dev/useaxis-dev-locks-api/) — Advisory per-file locks with tamper detection.
+- [Axis MCP API](https://apis.io/apis/useaxis-dev/useaxis-dev-mcp-api/) — The same capabilities as MCP tools.
+- [Axis Search API](https://apis.io/apis/useaxis-dev/useaxis-dev-search-api/) — Code retrieval over an indexed project. Requires Pro.
+- [Axis Team API](https://apis.io/apis/useaxis-dev/useaxis-dev-team-api/) — Presence and the shared notepad.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Axis Agentic Access](https://apis.io/agentic-access/useaxis-dev/useaxis-dev-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Useaxis Dev Context](https://apis.io/jsonld/useaxis-dev/useaxis-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Axis API Rules](https://apis.io/rules/useaxis-dev/useaxis-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Axis Authentication](https://apis.io/security/useaxis-dev/useaxis-dev-authentication/)
+- [Axis Domain Security](https://apis.io/security/useaxis-dev/useaxis-dev-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Axis Scopes](https://apis.io/scopes/useaxis-dev/useaxis-dev-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useaxis.dev/)
+- [Documentation](https://useaxis.dev/docs)
+- [Getting started](https://useaxis.dev/docs#getting-started)
+- [Sign up](https://useaxis.dev/signup)
+- [Support](https://useaxis.dev/contact)
+- [Terms of service](https://useaxis.dev/terms)
+- [Privacy policy](https://useaxis.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.1** — developing · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 50.0 |
+| Contract quality | 54.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 34.2 |
+
+**Agent readiness 56.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useaxis-dev/](https://apis.io/providers/useaxis-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Axis: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/useaxis-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
